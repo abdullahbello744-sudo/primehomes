@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Properties — PrimeHomes Real Estate</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="logo">Prime<span>Homes</span></a>
+      <button class="menu-toggle" id="menuToggle">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="properties.html" class="active">Properties</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- PROPERTIES -->
+  <section class="section">
+    <div class="container">
+      <div class="section-title">
+        <h2>Our Properties</h2>
+        <p>Browse homes for sale and rent across Nigeria</p>
+      </div>
+
+      <!-- Filters -->
+      <div class="filter-bar">
+        <input type="text" id="searchInput" placeholder="Search by location or title..." />
+        <select id="typeFilter">
+          <option value="all">All Types</option>
+          <option value="sale">For Sale</option>
+          <option value="rent">For Rent</option>
+        </select>
+        <button class="filter-btn active" data-type="all">All</button>
+        <button class="filter-btn" data-type="sale">For Sale</button>
+        <button class="filter-btn" data-type="rent">For Rent</button>
+      </div>
+
+      <!-- Grid -->
+      <div class="property-grid" id="propertyGrid"></div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h3>PrimeHomes</h3>
+          <p>Nigeria's trusted real estate partner for buying, selling, and renting premium properties.</p>
+        </div>
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+          <a href="index.html">Home</a>
+          <a href="properties.html">Properties</a>
+          <a href="about.html">About Us</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h3>Contact</h3>
+          <p>📞 +234 707 236 8170</p>
+          <p>✉️ info@primehomes.ng</p>
+          <p>📍 Lagos, Nigeria</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        © 2025 PrimeHomes Real Estate. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Floating Button -->
+  <a href="https://wa.me/2347072368170?text=Hello%20PrimeHomes,%20I%20need%20help%20finding%20a%20property."
+     target="_blank" class="whatsapp-float">💬</a>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Properties — PrimeHomes Real Estate</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <img src="images/logo.png" alt="PrimeHomes" class="logo-img"
+             onerror="this.style.display='none'; this.nextElementSibling.style.display='inline';" />
+        <span class="logo-text" style="display:none;">Prime<span>Homes</span></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="properties.html" class="active">Properties</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- PROPERTIES -->
+  <section class="section">
+    <div class="container">
+      <div class="section-title">
+        <h2>Our Properties</h2>
+        <p>Browse homes for sale and rent across Nigeria</p>
+      </div>
+
+      <!-- Filters -->
+      <div class="filter-bar">
+        <input type="text" id="searchInput" placeholder="Search by location or title..." />
+        <select id="typeFilter">
+          <option value="all">All Types</option>
+          <option value="sale">For Sale</option>
+          <option value="rent">For Rent</option>
+          <option value="promo">🎄 15% OFF Promo</option>
+        </select>
+        <button class="filter-btn active" data-type="all">All</button>
+        <button class="filter-btn" data-type="sale">For Sale</button>
+        <button class="filter-btn" data-type="rent">For Rent</button>
+        <button class="filter-btn filter-promo" data-type="promo">🎄 15% OFF</button>
+      </div>
+
+      <!-- Grid -->
+      <div class="property-grid" id="propertyGrid"></div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h3>PrimeHomes</h3>
+          <p>Nigeria's trusted real estate partner for buying, selling, and renting premium properties.</p>
+        </div>
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+          <a href="index.html">Home</a>
+          <a href="properties.html">Properties</a>
+          <a href="about.html">About Us</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h3>Contact</h3>
+          <p>📞 +234 707 236 8170</p>
+          <p>✉️ info@primehomes.ng</p>
+          <p>📍 Lagos, Nigeria</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        © 2025 PrimeHomes Real Estate. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING SIDE PROMO LOGO BADGE -->
+  <a href="https://wa.me/2347072368170?text=Hello%20PrimeHomes,%20I%20want%20to%20claim%20the%2015%25%20Christmas%20Discount!"
+     target="_blank" class="side-promo-badge" title="15% Christmas Discount">
+    <span class="side-promo-icon">🎄</span>
+    <span class="side-promo-text">15% OFF<br><small>CHRISTMAS</small></span>
+  </a>
+
+  <!-- WhatsApp Floating Button -->
+  <a href="https://wa.me/2347072368170?text=Hello%20PrimeHomes,%20I%20need%20help%20finding%20a%20property."
+     target="_blank" class="whatsapp-float">💬</a>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>// =====================================================
+// PRIMEHOMES — MAIN JAVASCRIPT (RIBBON + PROMO FILTER)
+// =====================================================
+
+const menuToggle = document.getElementById("menuToggle");
+const navLinks = document.getElementById("navLinks");
+
+if (menuToggle && navLinks) {
+  menuToggle.addEventListener("click", () => {
+    navLinks.classList.toggle("open");
+  });
+}
+
+function createPropertyCard(property) {
+  const badgeClass = property.type === "sale" ? "badge-sale" : "badge-rent";
+  const badgeText = property.type === "sale" ? "For Sale" : "For Rent";
+
+  const whatsappMsg = encodeURIComponent(
+    `Hello PrimeHomes, I'm interested in "${property.title}" (${property.location}) listed at ${formatNaira(property.price)}.`
+  );
+
+  const allImages = [property.image, ...(property.interiors || [])];
+
+  const slidesHTML = allImages
+    .map(
+      (img, index) => `
+        <div class="slider-slide ${index === 0 ? "active" : ""}">
+          <img src="${img}" alt="${property.title} photo ${index + 1}"
+               onerror="this.src='https://via.placeholder.com/400x250?text=PrimeHomes'" />
+        </div>
+      `
+    )
+    .join("");
+
+  const ribbonHTML = property.promo
+    ? `<div class="promo-ribbon">🎄 15% OFF</div>`
+    : "";
+
+  const priceHTML = property.promo
+    ? `
+      <div class="price">
+        <span class="old-price">${formatNaira(property.price)}</span>
+        ${formatNaira(getDiscountedPrice(property.price))}
+        <span class="usd">~ ${formatUSD(Math.round(property.priceUSD * 0.85))} <span class="discount-text">(15% OFF)</span></span>
+      </div>
+    `
+    : `
+      <div class="price">
+        ${formatNaira(property.price)}
+        <span class="usd">~ ${formatUSD(property.priceUSD)}</span>
+      </div>
+    `;
+
+  return `
+    <div class="property-card">
+      <div class="img-wrap card-slider" data-current="0" data-total="${allImages.length}">
+        ${slidesHTML}
+        <span class="badge ${badgeClass}">${badgeText}</span>
+        ${ribbonHTML}
+
+        <button class="slider-btn slider-prev" onclick="slideCard(this, -1)">‹</button>
+        <button class="slider-btn slider-next" onclick="slideCard(this, 1)">›</button>
+        <div class="slider-counter">1 / ${allImages.length}</div>
+      </div>
+
+      <div class="card-body">
+        ${priceHTML}
+        <h3>${property.title}</h3>
+        <div class="location">📍 ${property.location}</div>
+        <div class="features">
+          <span>🛏 ${property.bedrooms} Beds</span>
+          <span>🛁 ${property.bathrooms} Baths</span>
+          <span>📐 ${property.area}</span>
+        </div>
+        <div class="card-actions">
+          <a href="property.html?id=${property.id}" class="btn btn-navy">View Details</a>
+          <a href="https://wa.me/${WHATSAPP_NUMBER}?text=${whatsappMsg}"
+             target="_blank" class="btn btn-gold">WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  `;
+}
+
+function slideCard(btn, direction) {
+  const slider = btn.closest(".card-slider");
+  const slides = slider.querySelectorAll(".slider-slide");
+  const counter = slider.querySelector(".slider-counter");
+  let current = parseInt(slider.dataset.current);
+
+  slides[current].classList.remove("active");
+  current = (current + direction + slides.length) % slides.length;
+  slides[current].classList.add("active");
+
+  slider.dataset.current = current;
+  counter.textContent = `${current + 1} / ${slides.length}`;
+}
+
+const featuredGrid = document.getElementById("featuredGrid");
+if (featuredGrid) {
+  const featured = properties.slice(0, 20);
+  featuredGrid.innerHTML = featured.map(createPropertyCard).join("");
+}
+
+const propertyGrid = document.getElementById("propertyGrid");
+if (propertyGrid) {
+  let currentType = "all";
+  let currentSearch = "";
+
+  function renderProperties() {
+    let filtered = properties;
+
+    if (currentType === "sale" || currentType === "rent") {
+      filtered = filtered.filter((p) => p.type === currentType);
+    } else if (currentType === "promo") {
+      filtered = filtered.filter((p) => p.promo === true);
+    }
+
+    if (currentSearch.trim() !== "") {
+      const q = currentSearch.toLowerCase();
+      filtered = filtered.filter(
+        (p) =>
+          p.title.toLowerCase().includes(q) ||
+          p.location.toLowerCase().includes(q)
+      );
+    }
+
+    if (filtered.length === 0) {
+      propertyGrid.innerHTML = `
+        <div class="empty-state">
+          <h3>No properties found</h3>
+          <p>Try adjusting your search or filter.</p>
+        </div>
+      `;
+    } else {
+      propertyGrid.innerHTML = filtered.map(createPropertyCard).join("");
+    }
+  }
+
+  const searchInput = document.getElementById("searchInput");
+  if (searchInput) {
+    searchInput.addEventListener("input", (e) => {
+      currentSearch = e.target.value;
+      renderProperties();
+    });
+  }
+
+  const typeFilter = document.getElementById("typeFilter");
+  if (typeFilter) {
+    typeFilter.addEventListener("change", (e) => {
+      currentType = e.target.value;
+      document.querySelectorAll(".filter-btn").forEach((b) => {
+        b.classList.toggle("active", b.dataset.type === currentType);
+      });
+      renderProperties();
+    });
+  }
+
+  document.querySelectorAll(".filter-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      currentType = btn.dataset.type;
+      document.querySelectorAll(".filter-btn").forEach((b) => b.classList.remove("active"));
+      btn.classList.add("active");
+      if (typeFilter) typeFilter.value = currentType;
+      renderProperties();
+    });
+  });
+
+  renderProperties();
+}
+
+const detailContainer = document.getElementById("detailContainer");
+if (detailContainer) {
+  const params = new URLSearchParams(window.location.search);
+  const id = parseInt(params.get("id"));
+  const property = properties.find((p) => p.id === id);
+
+  if (!property) {
+    detailContainer.innerHTML = `
+      <div class="empty-state">
+        <h3>Property not found</h3>
+        <p><a href="properties.html" style="color:#d4a24e;">← Back to all properties</a></p>
+      </div>
+    `;
+  } else {
+    const badgeText = property.type === "sale" ? "For Sale" : "For Rent";
+    const whatsappMsg = encodeURIComponent(
+      `Hello PrimeHomes, I'm interested in "${property.title}" (${property.location}) listed at ${formatNaira(property.price)}.`
+    );
+
+    document.title = `${property.title} — PrimeHomes`;
+
+    const allImages = [property.image, ...(property.interiors || [])];
+
+    const interiorsHTML = allImages
+      .map(
+        (img, index) => `
+          <div class="interior-photo">
+            <img src="${img}" alt="${property.title} photo ${index + 1}"
+                 onerror="this.src='https://via.placeholder.com/400x260?text=Photo+${index + 1}'" />
+          </div>
+        `
+      )
+      .join("");
+
+    const promoHTML = property.promo
+      ? `<div class="detail-promo">🎄 Christmas Special — 15% OFF Applied!</div>`
+      : "";
+
+    const priceHTML = property.promo
+      ? `
+        <div class="detail-price">
+          <span class="old-price" style="font-size:1.2rem; text-decoration:line-through; color:#6b7280;">${formatNaira(property.price)}</span><br/>
+          ${formatNaira(getDiscountedPrice(property.price))}
+          <span class="usd">~ ${formatUSD(Math.round(property.priceUSD * 0.85))}</span>
+        </div>
+      `
+      : `
+        <div class="detail-price">
+          ${formatNaira(property.price)}
+          <span class="usd">~ ${formatUSD(property.priceUSD)}</span>
+        </div>
+      `;
+
+    detailContainer.innerHTML = `
+      <a href="properties.html" style="color:#0a1f3c; font-weight:600;">← Back to Properties</a>
+      <div class="property-detail">
+        <div class="detail-img">
+          <img src="${property.image}" alt="${property.title}"
+               onerror="this.src='https://via.placeholder.com/800x450?text=PrimeHomes'" />
+        </div>
+        <div class="detail-body">
+          <span class="badge ${property.type === "sale" ? "badge-sale" : "badge-rent"}"
+                style="position:static; display:inline-block; margin-bottom:1rem;">
+            ${badgeText}
+          </span>
+          ${promoHTML}
+          <h1>${property.title}</h1>
+          <div class="detail-location">📍 ${property.location}</div>
+          ${priceHTML}
+          <div class="detail-stats">
+            <div class="stat"><strong>${property.bedrooms}</strong><span>Bedrooms</span></div>
+            <div class="stat"><strong>${property.bathrooms}</strong><span>Bathrooms</span></div>
+            <div class="stat"><strong>${property.area}</strong><span>Area</span></div>
+          </div>
+          <p>${property.description}</p>
+
+          <h3 style="color:#0a1f3c; margin: 2rem 0 1rem;">All Photos</h3>
+          <div class="interiors-grid">
+            ${interiorsHTML}
+          </div>
+
+          <div style="display:flex; gap:1rem; flex-wrap:wrap; margin-top:2rem;">
+            <a href="https://wa.me/${WHATSAPP_NUMBER}?text=${whatsappMsg}"
+               target="_blank" class="btn btn-gold">💬 Contact Agent on WhatsApp</a>
+            <a href="contact.html" class="btn btn-navy">More Info</a>
+          </div>
+        </div>
+      </div>
+    `;
+  }
+}
+
+const contactForm = document.getElementById("contactForm");
+if (contactForm) {
+  contactForm.addEventListener("submit", (e) => {
+    e.preventDefault();
+    const name = document.getElementById("name").value;
+    const email = document.getElementById("email").value;
+    const message = document.getElementById("message").value;
+
+    const text = encodeURIComponent(
+      `Hello PrimeHomes,\n\nName: ${name}\nEmail: ${email}\n\nMessage: ${message}`
+    );
+
+    window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${text}`, "_blank");
+  });
+}

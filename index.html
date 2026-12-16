@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PrimeHomes Real Estate — Luxury Homes in Nigeria</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="logo">Prime<span>Homes</span></a>
+      <button class="menu-toggle" id="menuToggle">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="properties.html">Properties</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Find Your <span>Dream Home</span> in Nigeria</h1>
+      <p>Discover luxury homes, apartments, and investments in Lagos, Abuja, Port Harcourt, and beyond.</p>
+      <div class="hero-buttons">
+        <a href="properties.html" class="btn btn-gold">Browse Properties</a>
+        <a href="contact.html" class="btn btn-outline">Contact an Agent</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED PROPERTIES -->
+  <section class="section">
+    <div class="container">
+      <div class="section-title">
+        <h2>Featured Properties</h2>
+        <p>Handpicked homes for sale and rent — 15% Christmas discount on selected listings!</p>
+      </div>
+      <div class="property-grid" id="featuredGrid"></div>
+      <div style="text-align:center; margin-top:2.5rem;">
+        <a href="properties.html" class="btn btn-navy">View All Properties</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE US -->
+  <section class="section" style="background:#fff;">
+    <div class="container">
+      <div class="section-title">
+        <h2>Why Choose PrimeHomes</h2>
+        <p>Trusted by hundreds of families and investors</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-box">
+          <div class="icon">🏠</div>
+          <h3>Verified Listings</h3>
+          <p>Every property is inspected and verified before listing. No surprises.</p>
+        </div>
+        <div class="feature-box">
+          <div class="icon">💰</div>
+          <h3>Best Prices</h3>
+          <p>Competitive pricing in both Naira and USD, with transparent fees.</p>
+        </div>
+        <div class="feature-box">
+          <div class="icon">📱</div>
+          <h3>Instant WhatsApp Support</h3>
+          <p>Chat directly with our agents on WhatsApp and get answers fast.</p>
+        </div>
+        <div class="feature-box">
+          <div class="icon">🔑</div>
+          <h3>End-to-End Service</h3>
+          <p>From inspection to paperwork, we guide you every step of the way.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section">
+    <div class="container">
+      <div class="cta-banner">
+        <h2>Ready to Find Your Next Home?</h2>
+        <p>Talk to a PrimeHomes agent today — we're just one message away.</p>
+        <a href="https://wa.me/2347072368170?text=Hello%20PrimeHomes,%20I'm%20interested%20in%20a%20property."
+           target="_blank" class="btn btn-gold">Chat on WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h3>PrimeHomes</h3>
+          <p>Nigeria's trusted real estate partner for buying, selling, and renting premium properties.</p>
+        </div>
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+          <a href="index.html">Home</a>
+          <a href="properties.html">Properties</a>
+          <a href="about.html">About Us</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h3>Contact</h3>
+          <p>📞 +234 707 236 8170</p>
+          <p>✉️ info@primehomes.ng</p>
+          <p>📍 Lagos, Nigeria</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        © 2025 PrimeHomes Real Estate. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING SIDE PROMO LOGO BADGE -->
+  <a href="https://wa.me/2347072368170?text=Hello%20PrimeHomes,%20I%20want%20to%20claim%20the%2015%25%20Christmas%20Discount!"
+     target="_blank" class="side-promo-badge" title="15% Christmas Discount">
+    <span class="side-promo-icon">🎄</span>
+    <span class="side-promo-text">15% OFF<br><small>CHRISTMAS</small></span>
+  </a>
+
+  <!-- WhatsApp Floating Button -->
+  <a href="https://wa.me/2347072368170?text=Hello%20PrimeHomes,%20I%20need%20help%20finding%20a%20property."
+     target="_blank" class="whatsapp-float" title="Chat with us on WhatsApp">💬</a>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PrimeHomes Real Estate — Luxury Homes in Nigeria</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <img src="images/logo.png" alt="PrimeHomes" class="logo-img"
+             onerror="this.style.display='none'; this.nextElementSibling.style.display='inline';" />
+        <span class="logo-text" style="display:none;">Prime<span>Homes</span></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="properties.html">Properties</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Find Your <span>Dream Home</span> in Nigeria</h1>
+      <p>Discover luxury homes, apartments, and investments in Lagos, Abuja, Port Harcourt, and beyond.</p>
+      <div class="hero-buttons">
+        <a href="properties.html" class="btn btn-gold">Browse Properties</a>
+        <a href="contact.html" class="btn btn-outline">Contact an Agent</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED PROPERTIES -->
+  <section class="section">
+    <div class="container">
+      <div class="section-title">
+        <h2>Featured Properties</h2>
+        <p>Handpicked homes for sale and rent — 15% Christmas discount on selected listings!</p>
+      </div>
+      <div class="property-grid" id="featuredGrid"></div>
+      <div style="text-align:center; margin-top:2.5rem;">
+        <a href="properties.html" class="btn btn-navy">View All Properties</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE US -->
+  <section class="section" style="background:#fff;">
+    <div class="container">
+      <div class="section-title">
+        <h2>Why Choose PrimeHomes</h2>
+        <p>Trusted by hundreds of families and investors</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-box">
+          <div class="icon">🏠</div>
+          <h3>Verified Listings</h3>
+          <p>Every property is inspected and verified before listing. No surprises.</p>
+        </div>
+        <div class="feature-box">
+          <div class="icon">💰</div>
+          <h3>Best Prices</h3>
+          <p>Competitive pricing in both Naira and USD, with transparent fees.</p>
+        </div>
+        <div class="feature-box">
+          <div class="icon">📱</div>
+          <h3>Instant WhatsApp Support</h3>
+          <p>Chat directly with our agents on WhatsApp and get answers fast.</p>
+        </div>
+        <div class="feature-box">
+          <div class="icon">🔑</div>
+          <h3>End-to-End Service</h3>
+          <p>From inspection to paperwork, we guide you every step of the way.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section">
+    <div class="container">
+      <div class="cta-banner">
+        <h2>Ready to Find Your Next Home?</h2>
+        <p>Talk to a PrimeHomes agent today — we're just one message away.</p>
+        <a href="https://wa.me/2347072368170?text=Hello%20PrimeHomes,%20I'm%20interested%20in%20a%20property."
+           target="_blank" class="btn btn-gold">Chat on WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h3>PrimeHomes</h3>
+          <p>Nigeria's trusted real estate partner for buying, selling, and renting premium properties.</p>
+        </div>
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+          <a href="index.html">Home</a>
+          <a href="properties.html">Properties</a>
+          <a href="about.html">About Us</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h3>Contact</h3>
+          <p>📞 +234 707 236 8170</p>
+          <p>✉️ info@primehomes.ng</p>
+          <p>📍 Lagos, Nigeria</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        © 2025 PrimeHomes Real Estate. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING SIDE PROMO LOGO BADGE (RIGHT SIDE) -->
+  <a href="https://wa.me/2347072368170?text=Hello%20PrimeHomes,%20I%20want%20to%20claim%20the%2015%25%20Christmas%20Discount!"
+     target="_blank" class="side-promo-badge" title="15% Christmas Discount">
+    <span class="side-promo-icon">🎄</span>
+    <span class="side-promo-text">15% OFF<br><small>CHRISTMAS</small></span>
+  </a>
+
+  <!-- WhatsApp Floating Button -->
+  <a href="https://wa.me/2347072368170?text=Hello%20PrimeHomes,%20I%20need%20help%20finding%20a%20property."
+     target="_blank" class="whatsapp-float" title="Chat with us on WhatsApp">💬</a>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PrimeHomes Real Estate — Luxury Homes in Nigeria</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <img src="images/logo.png" alt="PrimeHomes" class="logo-img"
+             onerror="this.style.display='none'; this.nextElementSibling.style.display='inline';" />
+        <span class="logo-text" style="display:none;">Prime<span>Homes</span></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="properties.html">Properties</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Find Your <span>Dream Home</span> in Nigeria</h1>
+      <p>Discover luxury homes, apartments, and investments in Lagos, Abuja, Port Harcourt, and beyond.</p>
+      <div class="hero-buttons">
+        <a href="properties.html" class="btn btn-gold">Browse Properties</a>
+        <a href="contact.html" class="btn btn-outline">Contact an Agent</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED PROPERTIES -->
+  <section class="section">
+    <div class="container">
+      <div class="section-title">
+        <h2>Featured Properties</h2>
+        <p>Handpicked homes for sale and rent — 15% Christmas discount on selected listings!</p>
+      </div>
+      <div class="property-grid" id="featuredGrid"></div>
+      <div style="text-align:center; margin-top:2.5rem;">
+        <a href="properties.html" class="btn btn-navy">View All Properties</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE US -->
+  <section class="section" style="background:#fff;">
+    <div class="container">
+      <div class="section-title">
+        <h2>Why Choose PrimeHomes</h2>
+        <p>Trusted by hundreds of families and investors</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-box">
+          <div class="icon">🏠</div>
+          <h3>Verified Listings</h3>
+          <p>Every property is inspected and verified before listing. No surprises.</p>
+        </div>
+        <div class="feature-box">
+          <div class="icon">💰</div>
+          <h3>Best Prices</h3>
+          <p>Competitive pricing in both Naira and USD, with transparent fees.</p>
+        </div>
+        <div class="feature-box">
+          <div class="icon">📱</div>
+          <h3>Instant WhatsApp Support</h3>
+          <p>Chat directly with our agents on WhatsApp and get answers fast.</p>
+        </div>
+        <div class="feature-box">
+          <div class="icon">🔑</div>
+          <h3>End-to-End Service</h3>
+          <p>From inspection to paperwork, we guide you every step of the way.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section">
+    <div class="container">
+      <div class="cta-banner">
+        <h2>Ready to Find Your Next Home?</h2>
+        <p>Talk to a PrimeHomes agent today — we're just one message away.</p>
+        <a href="https://wa.me/2347072368170?text=Hello%20PrimeHomes,%20I'm%20interested%20in%20a%20property."
+           target="_blank" class="btn btn-gold">Chat on WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h3>PrimeHomes</h3>
+          <p>Nigeria's trusted real estate partner for buying, selling, and renting premium properties.</p>
+        </div>
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+          <a href="index.html">Home</a>
+          <a href="properties.html">Properties</a>
+          <a href="about.html">About Us</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h3>Contact</h3>
+          <p>📞 +234 707 236 8170</p>
+          <p>✉️ info@primehomes.ng</p>
+          <p>📍 Lagos, Nigeria</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        © 2025 PrimeHomes Real Estate. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING SIDE PROMO LOGO BADGE (RIGHT SIDE) -->
+  <a href="https://wa.me/2347072368170?text=Hello%20PrimeHomes,%20I%20want%20to%20claim%20the%2015%25%20Christmas%20Discount!"
+     target="_blank" class="side-promo-badge" title="15% Christmas Discount">
+    <span class="side-promo-icon">🎄</span>
+    <span class="side-promo-text">15% OFF<br><small>CHRISTMAS</small></span>
+  </a>
+
+  <!-- WhatsApp Floating Button -->
+  <a href="https://wa.me/2347072368170?text=Hello%20PrimeHomes,%20I%20need%20help%20finding%20a%20property."
+     target="_blank" class="whatsapp-float" title="Chat with us on WhatsApp">💬</a>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PrimeHomes Real Estate — Luxury Homes in Nigeria</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <img src="images/logo.png" alt="PrimeHomes" class="logo-img"
+             onerror="this.style.display='none'; this.nextElementSibling.style.display='inline';" />
+        <span class="logo-text" style="display:none;">Prime<span>Homes</span></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="properties.html">Properties</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Find Your <span>Dream Home</span> in Nigeria</h1>
+      <p>Discover luxury homes, apartments, and investments in Lagos, Abuja, Port Harcourt, and beyond.</p>
+      <div class="hero-buttons">
+        <a href="properties.html" class="btn btn-gold">Browse Properties</a>
+        <a href="contact.html" class="btn btn-outline">Contact an Agent</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED PROPERTIES -->
+  <section class="section">
+    <div class="container">
+      <div class="section-title">
+        <h2>Featured Properties</h2>
+        <p>Handpicked homes for sale and rent — 15% Christmas discount on selected listings!</p>
+      </div>
+      <div class="property-grid" id="featuredGrid"></div>
+      <div style="text-align:center; margin-top:2.5rem;">
+        <a href="properties.html" class="btn btn-navy">View All Properties</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE US -->
+  <section class="section" style="background:#fff;">
+    <div class="container">
+      <div class="section-title">
+        <h2>Why Choose PrimeHomes</h2>
+        <p>Trusted by hundreds of families and investors</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-box">
+          <div class="icon">🏠</div>
+          <h3>Verified Listings</h3>
+          <p>Every property is inspected and verified before listing. No surprises.</p>
+        </div>
+        <div class="feature-box">
+          <div class="icon">💰</div>
+          <h3>Best Prices</h3>
+          <p>Competitive pricing in both Naira and USD, with transparent fees.</p>
+        </div>
+        <div class="feature-box">
+          <div class="icon">📱</div>
+          <h3>Instant WhatsApp Support</h3>
+          <p>Chat directly with our agents on WhatsApp and get answers fast.</p>
+        </div>
+        <div class="feature-box">
+          <div class="icon">🔑</div>
+          <h3>End-to-End Service</h3>
+          <p>From inspection to paperwork, we guide you every step of the way.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section">
+    <div class="container">
+      <div class="cta-banner">
+        <h2>Ready to Find Your Next Home?</h2>
+        <p>Talk to a PrimeHomes agent today — we're just one message away.</p>
+        <a href="https://wa.me/2347072368170?text=Hello%20PrimeHomes,%20I'm%20interested%20in%20a%20property."
+           target="_blank" class="btn btn-gold">Chat on WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h3>PrimeHomes</h3>
+          <p>Nigeria's trusted real estate partner for buying, selling, and renting premium properties.</p>
+        </div>
+        <div class="footer-col">
+          <h3>Quick Links</h3>
+          <a href="index.html">Home</a>
+          <a href="properties.html">Properties</a>
+          <a href="about.html">About Us</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h3>Contact</h3>
+          <p>📞 +234 707 236 8170</p>
+          <p>✉️ info@primehomes.ng</p>
+          <p>📍 Lagos, Nigeria</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        © 2025 PrimeHomes Real Estate. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING SIDE PROMO LOGO BADGE (RIGHT SIDE) -->
+  <a href="https://wa.me/2347072368170?text=Hello%20PrimeHomes,%20I%20want%20to%20claim%20the%2015%25%20Christmas%20Discount!"
+     target="_blank" class="side-promo-badge" title="15% Christmas Discount">
+    <span class="side-promo-icon">🎄</span>
+    <span class="side-promo-text">15% OFF<br><small>CHRISTMAS</small></span>
+  </a>
+
+  <!-- WhatsApp Floating Button -->
+  <a href="https://wa.me/2347072368170?text=Hello%20PrimeHomes,%20I%20need%20help%20finding%20a%20property."
+     target="_blank" class="whatsapp-float" title="Chat with us on WhatsApp">💬</a>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
